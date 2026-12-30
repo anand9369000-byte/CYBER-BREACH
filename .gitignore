@@ -1,0 +1,2 @@
+cd D:\cyber-breach
+"*.exe`n*.zip`nscores.dat" | Out-File -FilePath .gitignore -Encoding ascii
